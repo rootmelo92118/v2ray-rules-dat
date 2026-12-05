@@ -1,0 +1,15 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/meta-ai
+! domain: 8
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||llama.com^
+||meta.ai^
+||metaaiusercontent.com^
+||metaaivm.com^
+||muse.ai^
+||vibes.ai^
+||ai.meta.com^
+||aidemos.meta.com^
