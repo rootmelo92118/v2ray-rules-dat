@@ -1,0 +1,21 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/rostelecom
+# domain: 12
+# full: 1
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,azbukainterneta.ru
+  - DOMAIN-SUFFIX,o7.com
+  - DOMAIN-SUFFIX,onlime.ru
+  - DOMAIN-SUFFIX,rostelecom-rb.ru
+  - DOMAIN-SUFFIX,rostelecom.ru
+  - DOMAIN-SUFFIX,rt.ru
+  - DOMAIN-SUFFIX,xn--e1aapchhekkk.xn--p1ai
+  - DOMAIN-SUFFIX,restream-media.net
+  - DOMAIN-SUFFIX,restream.ru
+  - DOMAIN-SUFFIX,more.tv
+  - DOMAIN-SUFFIX,wink.am
+  - DOMAIN-SUFFIX,wink.ru
+  - DOMAIN,sentry.iptv.rt.ru
