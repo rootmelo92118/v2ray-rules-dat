@@ -1,0 +1,64 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-social-media-cn
+! domain: 57
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||uneedx.com^
+||jike.city^
+||baihe.com^
+||vipbaihe.com^
+||dandan818.com^
+||dandanvoice.com^
+||duoduo.link^
+||zhenai.com^
+||uboxs.com^
+||fanfou.com^
+||immomo.com^
+||momocdn.com^
+||izuiyou.com^
+||ixiaochuan.cn^
+||xiaochuankeji.cn^
+||zuiyou.tv^
+||jiayuan.com^
+||jyimg.com^
+||maimai.cn^
+||taou.com^
+||qianliaowang.com^
+||qlchat.com^
+||soulapp.cn^
+||tancdn.com^
+||tantanapp.com^
+||uneed.com^
+||tieba.com^
+||vzuu.com^
+||hammi.cn^
+||zsxq.com^
+||coolapk.com^
+||coolapkmarket.com^
+||coolapkmarket.net^
+||gracg.com^
+||procg.cn^
+||hupu.com^
+||hupucdn.com^
+||shihuo.cn^
+||shihuocdn.cn^
+||laiyagushi.com^
+||ivwen.com^
+||meipian.cn^
+||meipian.me^
+||douban.com^
+||douban.fm^
+||doubanio.com^
+||zastatic.com^
+||jikecdn.com^
+||okjike.com^
+||okjk.co^
+||ruguoapp.com^
+||zhihu.com^
+||zhimg.com^
+||hoopchina.com.cn^
+||tieba.baidu.com^
+||crash2.zhihu.com^
+||zhihu-web-analytics.zhihu.com^
