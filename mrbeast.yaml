@@ -1,0 +1,16 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/mrbeast
+# domain: 8
+# full: 0
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,beastgames.com
+  - DOMAIN-SUFFIX,beastphilanthropy.org
+  - DOMAIN-SUFFIX,feastables.com
+  - DOMAIN-SUFFIX,lunchly.com
+  - DOMAIN-SUFFIX,mrbeast.store
+  - DOMAIN-SUFFIX,mrbeastburger.com
+  - DOMAIN-SUFFIX,mrbeastjobs.com
+  - DOMAIN-SUFFIX,themostdangerousgames.com

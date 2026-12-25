@@ -1,0 +1,18 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/timeweb
+# domain: 10
+# full: 0
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,timeweb.cloud
+  - DOMAIN-SUFFIX,timeweb.com
+  - DOMAIN-SUFFIX,timeweb.org
+  - DOMAIN-SUFFIX,timeweb.tech
+  - DOMAIN-SUFFIX,timewebcloud.kz
+  - DOMAIN-SUFFIX,tw1.ru
+  - DOMAIN-SUFFIX,tw1.su
+  - DOMAIN-SUFFIX,twc1.net
+  - DOMAIN-SUFFIX,twcstorage.ru
+  - DOMAIN-SUFFIX,webtm.ru
