@@ -1,0 +1,20 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/reddit
+! domain: 13
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||redditmail.com^
+||reddit.com^
+||redditblog.com^
+||reddithelp.com^
+||redditinc.com^
+||redd.it^
+||redditmedia.com^
+||redditspace.com^
+||redditstatic.com^
+||redditstatus.com^
+||reddituploads.com^
+||reddit.app.link^
+||reddit.map.fastly.net^

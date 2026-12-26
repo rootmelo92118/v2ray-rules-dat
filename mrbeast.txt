@@ -1,0 +1,15 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/mrbeast
+! domain: 8
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||beastgames.com^
+||beastphilanthropy.org^
+||feastables.com^
+||lunchly.com^
+||mrbeast.store^
+||mrbeastburger.com^
+||mrbeastjobs.com^
+||themostdangerousgames.com^
