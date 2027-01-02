@@ -1,0 +1,16 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/beisen
+! domain: 9
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||beisen.cn^
+||beisen.com^
+||beisenapp.com^
+||beisencloud.com^
+||beisenpaas.com^
+||italent.cn^
+||bsurl.cc^
+||bsurl.cn^
+||zhiye.com^

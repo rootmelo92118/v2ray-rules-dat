@@ -1,0 +1,16 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/xinhua
+! domain: 9
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||cnfin.com^
+||mcndata.cn^
+||news.cn^
+||newscdn.cn^
+||newsimg.cn^
+||shuwen.com^
+||xinhuanet.com^
+||xinhuaxmt.com^
+||xinhuazhiyun.com^

@@ -1,0 +1,20 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/midea
+! domain: 13
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||midea.com^
+||irsnp.com^
+||littleswan.com^
+||mdcdn.cn^
+||meizgd.com^
+||midea.cn^
+||mideaepayuat.com^
+||msmartlife.cn^
+||msmartlife.com^
+||smartmidea.net^
+||xiaomaigui.com^
+||hualingdq.com.cn^
+||midea.com.cn^

@@ -1,0 +1,29 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/category-education-ru
+! domain: 22
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||altaiobr04.ru^
+||chelyabinsk-sgo-edu-74.ru^
+||kartaslov.ru^
+||mel.fm^
+||melfm.ru^
+||omgtu.ru^
+||pishi-pravilno.ru^
+||pravilno-pishem.ru^
+||tak-pravilno.com^
+||hse.ru^
+||kakpishem.ru^
+||gramotei.online^
+||tomyo.app^
+||obr03.ru^
+||setevoygorodkrasnodar.ru^
+||sgo-egov66.ru^
+||ulyanovsk-sgo-cit73.ru^
+||sgo12.ru^
+||sgo171.ru^
+||sgo41.ru^
+||sgoedu74.ru^
+||sgo.tvobr.ru^

@@ -1,0 +1,21 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/kingdee
+! domain: 14
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||apusic.com^
+||bigdataxy.com^
+||cargeer.com^
+||guanyiyun.com^
+||jdy.com^
+||kdfpy.com^
+||kdzwy.com^
+||kingdee.com^
+||kingdeect.com^
+||kingdeepay.com^
+||wojiacloud.com^
+||yundeeiot.com^
+||yunzhijia.com^
+||zhihuiji.cn^
