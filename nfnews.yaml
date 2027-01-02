@@ -1,0 +1,15 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/nfnews
+# domain: 7
+# full: 0
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,nfnews.com
+  - DOMAIN-SUFFIX,southcn.com
+  - DOMAIN-SUFFIX,infzm.com
+  - DOMAIN-SUFFIX,nfpeople.com
+  - DOMAIN-SUFFIX,nfncb.cn
+  - DOMAIN-SUFFIX,nfzmy.com
+  - DOMAIN-SUFFIX,oeeee.com

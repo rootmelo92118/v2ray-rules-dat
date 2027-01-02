@@ -1,0 +1,19 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/roborock
+# domain: 11
+# full: 0
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,roborock.com
+  - DOMAIN-SUFFIX,roborock.jp
+  - DOMAIN-SUFFIX,roborock.sg
+  - DOMAIN-SUFFIX,roborock.tw
+  - DOMAIN-SUFFIX,rockrobo.com
+  - DOMAIN-SUFFIX,rockrobo.net
+  - DOMAIN-SUFFIX,roborock.com.tw
+  - DOMAIN-SUFFIX,roborock.com.ua
+  - DOMAIN-SUFFIX,roborock.com.ru
+  - DOMAIN-SUFFIX,roborock.cn
+  - DOMAIN-SUFFIX,rockrobo.cn

@@ -1,0 +1,21 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/midea
+# domain: 13
+# full: 0
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,midea.com
+  - DOMAIN-SUFFIX,irsnp.com
+  - DOMAIN-SUFFIX,littleswan.com
+  - DOMAIN-SUFFIX,mdcdn.cn
+  - DOMAIN-SUFFIX,meizgd.com
+  - DOMAIN-SUFFIX,midea.cn
+  - DOMAIN-SUFFIX,mideaepayuat.com
+  - DOMAIN-SUFFIX,msmartlife.cn
+  - DOMAIN-SUFFIX,msmartlife.com
+  - DOMAIN-SUFFIX,smartmidea.net
+  - DOMAIN-SUFFIX,xiaomaigui.com
+  - DOMAIN-SUFFIX,hualingdq.com.cn
+  - DOMAIN-SUFFIX,midea.com.cn

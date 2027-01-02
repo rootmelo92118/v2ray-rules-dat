@@ -1,0 +1,15 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/skyworth
+# domain: 7
+# full: 0
+# keyword: 0
+# regexp: 0 (not in rule-set)
+
+
+payload:
+  - DOMAIN-SUFFIX,skyworth.com
+  - DOMAIN-SUFFIX,skyworthbox.com
+  - DOMAIN-SUFFIX,skyworthdigital.com
+  - DOMAIN-SUFFIX,skyworthiot.com
+  - DOMAIN-SUFFIX,xiaopaitech.com
+  - DOMAIN-SUFFIX,coocaa.com
+  - DOMAIN-SUFFIX,coocaatv.com
